@@ -1,0 +1,167 @@
+{
+  "ThemeId": "d31033d8-a15d-4974-a47d-b7c7b958e0b1",
+  "ThemeName": "Joy-Con",
+  "Description": "i18n:theme_description",
+  "ThemeAuthor": "dragonish",
+  "Version": "1.0.0",
+  "MinWoxVersion": "2.4.5",
+  "SchemaVersion": 2,
+  "BaseBackgroundColor": "#3E3F43",
+  "BaseTextColor": "#FFFFFF",
+  "BaseAccentColor": "#DAF061",
+  "AppBackgroundColor": "transparent",
+  "AppBorderWidth": 0,
+  "AppBorderRadius": 0,
+  "AppPaddingTop": 0,
+  "AppPaddingRight": 0,
+  "AppPaddingBottom": 0,
+  "AppPaddingLeft": 0,
+  "QueryBoxBackgroundColor": "#3E3F43",
+  "QueryBoxFontColor": "#FFFFFF",
+  "QueryBoxCursorColor": "#FFFFFF",
+  "QueryBoxBorderRadius": 0,
+  "QueryBoxTextSelectionBackgroundColor": "#DAF061",
+  "QueryBoxTextSelectionColor": "#000000",
+  "ResultItemTitleColor": "#FFFFFF",
+  "ResultItemSubTitleColor": "#9AA0A6",
+  "ResultItemTailTextColor": "#DAF061",
+  "ResultItemBorderRadius": 6,
+  "ResultItemPaddingLeft": 13,
+  "ResultItemPaddingRight": 12,
+  "ResultItemHoverBackgroundColor": "#1E2A2E",
+  "ResultItemActiveBackgroundColor": "#DAF061",
+  "ResultItemActiveTitleColor": "#000000",
+  "ResultItemActiveSubTitleColor": "#262A12",
+  "ResultItemActiveTailTextColor": "#000000",
+  "ResultContainerPaddingTop": 8,
+  "ResultContainerPaddingBottom": 8,
+  "ToolbarBackgroundColor": "#3E3F43",
+  "ToolbarBorderColor": "#333333",
+  "ToolbarFontColor": "#FFFFFF",
+  "ToolbarPrimaryFontColor": "#FFFFFF",
+  "ToolbarHotkeyBackgroundColor": "#3E3F43",
+  "ToolbarHotkeyBorderColor": "#333333",
+  "ToolbarHotkeyFontColor": "#DAF061",
+  "ToolbarPrimaryHotkeyBackgroundColor": "#FF4655",
+  "ToolbarPrimaryHotkeyBorderColor": "#FF4655",
+  "ToolbarPrimaryHotkeyFontColor": "#000000",
+  "PreviewBackgroundColor": "#3E3F43",
+  "PreviewBorderColor": "#333333",
+  "PreviewBorderRadius": 0,
+  "PreviewSplitLineColor": "#333333",
+  "PreviewPropertyTitleColor": "#DAF061",
+  "PreviewTagBackgroundColor": "#FF4655",
+  "PreviewTagBorderColor": "#FF4655",
+  "PreviewTagBorderRadius": 0,
+  "PreviewTagFontColor": "#000000",
+  "ActionContainerBackgroundColor": "#3E3F43F2",
+  "ActionContainerBorderWidth": 0,
+  "ActionContainerBorderRadius": 6,
+  "ActionContainerDividerColor": "#333333",
+  "ActionContainerHeaderFontColor": "#DAF061",
+  "ActionQueryBoxBackgroundColor": "#1E2A2E",
+  "ActionQueryBoxBorderRadius": 6,
+  "ActionItemFontColor": "#FFFFFF",
+  "ActionItemBorderRadius": 6,
+  "ActionItemHotkeyBackgroundColor": "#3E3F43",
+  "ActionItemHotkeyBorderColor": "#333333",
+  "ActionItemHotkeyFontColor": "#DAF061",
+  "ActionItemActiveBackgroundColor": "#DAF061",
+  "ActionItemActiveFontColor": "#000000",
+  "ActionItemActiveHotkeyBackgroundColor": "#000000",
+  "ActionItemActiveHotkeyBorderColor": "#DAF061",
+  "ActionItemActiveHotkeyFontColor": "#DAF061",
+  "RefinementButtonBackgroundColor": "#3E3F43",
+  "RefinementButtonBorderColor": "#333333",
+  "RefinementButtonFontColor": "#FFFFFF",
+  "RefinementButtonIconColor": "#FFFFFF",
+  "RefinementButtonHoverBackgroundColor": "#1E2A2E",
+  "RefinementButtonActiveBackgroundColor": "#DAF061",
+  "RefinementButtonActiveBorderColor": "#DAF061",
+  "RefinementButtonActiveFontColor": "#000000",
+  "RefinementButtonActiveIconColor": "#000000",
+  "RefinementButtonActiveHoverBackgroundColor": "#FF4655",
+  "GlanceFontColor": "#DAF061",
+  "GlanceIconColor": "#DAF061",
+  "AttentionFontColor": "#FF4655",
+  "AttentionIconColor": "#FF4655",
+  "OverlayBackgroundColor": "#3E3F43",
+  "OverlayFontColor": "#FFFFFF",
+  "SuccessColor": "#DAF061",
+  "WarningColor": "#FFD800",
+  "WarningTextColor": "#FFD800",
+  "ScrollbarThumbColor": "#333333",
+  "ScrollbarThumbHoverColor": "#DAF061",
+  "ScrollbarThumbActiveColor": "#FF4655",
+  "ScrollbarBorderRadius": 0,
+  "Surfaces": {
+    "App": {
+      "ContentInsets": {
+        "Top": 4,
+        "Right": 46,
+        "Bottom": 4,
+        "Left": 46
+      },
+      "Frame": {
+        "Source": "assets/launcher-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 120,
+          "Right": 120,
+          "Bottom": 120,
+          "Left": 120
+        },
+        "Insets": {
+          "Top": 30,
+          "Right": 30,
+          "Bottom": 30,
+          "Left": 30
+        }
+      }
+    },
+    "QueryBox": {
+      "Frame": {
+        "Source": "assets/query-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 12,
+          "Right": 12,
+          "Bottom": 12,
+          "Left": 12
+        },
+        "Insets": {
+          "Top": 6,
+          "Right": 6,
+          "Bottom": 6,
+          "Left": 6
+        }
+      }
+    },
+    "ActionContainer": {
+      "Frame": {
+        "Source": "assets/action-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 12,
+          "Right": 12,
+          "Bottom": 12,
+          "Left": 12
+        },
+        "Insets": {
+          "Top": 6,
+          "Right": 6,
+          "Bottom": 6,
+          "Left": 6
+        }
+      }
+    }
+  },
+  "I18n": {
+    "en_US": {
+      "theme_description": "Charcoal tablet frame with neon blue on the left and neon red on the right: white text, yellow-green links and selection."
+    },
+    "zh_CN": {
+      "theme_description": "炭黑平板框架，左侧为霓虹蓝色，右侧为霓虹红色：白色文本、黄绿色链接与选中状态。"
+    }
+  }
+}
